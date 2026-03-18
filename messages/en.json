@@ -1,0 +1,110 @@
+{
+  "Common": {
+    "crmName": "CRM Dashboard"
+  },
+  "Header": {
+    "titles": {
+      "/": "Dashboard",
+      "/orders": "Orders",
+      "/inventory": "Inventory",
+      "/settings": "Settings",
+      "/notifications": "Notifications",
+      "/info": "Info"
+    },
+    "sidebarOpen": "Open sidebar",
+    "sidebarClose": "Close sidebar",
+    "sidebarExpand": "Expand sidebar",
+    "sidebarCollapse": "Collapse sidebar",
+    "notifications": "Open notifications",
+    "signedIn": "Signed in",
+    "logout": "Logout"
+  },
+  "Sidebar": {
+    "menu": "Menu",
+    "closeOverlay": "Close sidebar overlay",
+    "closeSidebar": "Close sidebar",
+    "items": {
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "inventory": "Inventory",
+      "settlements": "Settlements",
+      "reports": "Reports",
+      "settings": "Settings",
+      "info": "Info"
+    }
+  },
+  "DashboardShell": {
+    "checkingSession": "Checking your session...",
+    "signedOutTitle": "Signed out",
+    "signedOutMessage": "You have logged out of the CRM workspace."
+  },
+  "Overview": {
+    "goodMorning": "Good morning",
+    "goodAfternoon": "Good afternoon",
+    "goodEvening": "Good evening",
+    "goodNight": "Good night",
+    "owner": "Akash Enterprises",
+    "monthLabel": "Month",
+    "summary": "Monthly CRM view for {month}, with inventory alerts synced from the inventory table.",
+    "allMonths": "all months",
+    "loading": "Loading CRM data from Supabase...",
+    "ordersError": "Failed to fetch dashboard orders",
+    "inventoryError": "Failed to fetch inventory alerts"
+  },
+  "Settings": {
+    "eyebrow": "Settings",
+    "title": "CRM Settings",
+    "description": "Manage profile details, currency behavior, marketplace charges, shipping rules, data import defaults, and security controls for the whole CRM.",
+    "reset": "Reset Defaults",
+    "save": "Save Settings",
+    "savedTitle": "Settings saved",
+    "savedMessage": "Profile, fee, import, and security settings were updated for the CRM.",
+    "resetTitle": "Settings reset",
+    "resetMessage": "The CRM settings were restored to their default values.",
+    "inventorySyncFailedTitle": "Settings inventory sync failed",
+    "inventorySyncFailedMessage": "Failed to fetch inventory for shipping fees",
+    "inventoryError": "Failed to fetch inventory",
+    "language": {
+      "eyebrow": "Language",
+      "title": "Display Language",
+      "description": "Choose the language used across the CRM interface.",
+      "label": "Language",
+      "helper": "Your selection is saved in this browser and applied immediately.",
+      "english": "English",
+      "hindi": "Hindi"
+    }
+  },
+  "Info": {
+    "eyebrow": "Info",
+    "title": "CRM Information Center",
+    "description": "This page gives you a quick understanding of what the CRM does, the main features available today, how to use the workflow, the current app version, and where to get support.",
+    "overviewEyebrow": "App Overview",
+    "overviewTitle": "What This CRM Covers",
+    "overviewDescription": "This CRM is built to manage monthly business operations in one place. It combines order tracking, inventory management, dashboard analytics, notification monitoring, and configurable business settings so daily work stays inside a single interface.",
+    "featuresEyebrow": "Features",
+    "featuresTitle": "Core Feature Areas",
+    "guideEyebrow": "Guide",
+    "guideTitle": "How To Use",
+    "versionEyebrow": "Version",
+    "versionTitle": "Version Info",
+    "supportEyebrow": "Support",
+    "supportTitle": "Support & Contact"
+  },
+  "Notifications": {
+    "eyebrow": "Notifications",
+    "title": "Notification Center",
+    "description": "Track CRM activity, low stock alerts, and important status changes in one place.",
+    "markAllRead": "Mark All Read",
+    "clearAll": "Clear All",
+    "total": "Total Notifications",
+    "unread": "Unread",
+    "latestSource": "Latest Source",
+    "noActivity": "No activity yet",
+    "emptyTitle": "No notifications yet",
+    "emptyDescription": "New inventory alerts and CRM actions will start appearing here.",
+    "new": "New",
+    "markRead": "Mark Read",
+    "open": "Open",
+    "remove": "Remove"
+  }
+}
